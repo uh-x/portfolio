@@ -15,7 +15,7 @@ function loadLanguage(lang) {
 function initLanguage() {
   const saved = localStorage.getItem("portfolio_lang");
   const userLang = saved || (navigator.language || "en").substring(0, 2);
-  const lang = ["en", "ur", "fr"].includes(userLang) ? userLang : "en";
+  const lang = ["en", "de", "ur", "fr"].includes(userLang) ? userLang : "en";
 
   const select = document.getElementById("langSwitcher");
   if (select) {
