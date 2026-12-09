@@ -1,0 +1,40 @@
+{
+  "site_title": "Mehrsprachiges Portfolio",
+  "brand_name": "Mehrsprachiges Portfolio",
+  "nav_home": "Startseite",
+  "nav_about": "Über mich",
+  "nav_projects": "Projekte",
+  "nav_contact": "Kontakt",
+
+  "hero_title": "Software-Testingenieur & Entwickler mehrsprachiger Anwendungen",
+  "hero_sub": "Python • C++ • Rust • Kotlin • QA-Automatisierung",
+
+  "home_highlight_title": "Fokus auf Qualität, Leistung und saubere Architektur",
+  "home_highlight_text": "Ich entwerfe, entwickle und teste Anwendungen in verschiedenen Programmiersprachen und auf unterschiedlichen Plattformen, mit besonderem Schwerpunkt auf Zuverlässigkeit und Wartbarkeit.",
+  "home_view_projects": "Projekte ansehen",
+
+  "about_title": "Über mich",
+  "about_intro": "Ich arbeite in den Bereichen Softwaretest, Backend-Entwicklung, Systemprogrammierung und Android-Entwicklung mit Python, C++, Rust und Kotlin.",
+
+  "about_skills_title": "Technische Fähigkeiten",
+  "about_experience_title": "Berufliche Schwerpunkte",
+
+  "about_exp_1": "Softwaretests und QA-Automatisierungs-Frameworks.",
+  "about_exp_2": "Python-Backend- und Machine-Learning-Projekte.",
+  "about_exp_3": "Anwendungsentwicklung mit C++, Rust und Kotlin.",
+
+  "projects_title": "Projekte",
+  "projects_intro": "Eine Auswahl von Projekten aus den Bereichen Testing, Python, C++, Rust und Kotlin.",
+
+  "filter_all": "Alle",
+  "filter_testing": "Testing / QA",
+
+  "contact_title": "Kontakt",
+  "contact_intro": "Kontaktieren Sie mich gerne für Zusammenarbeit, freiberufliche Projekte oder technische Diskussionen.",
+
+  "contact_email_label": "E-Mail",
+  "contact_linkedin_label": "LinkedIn",
+  "contact_github_label": "GitHub",
+
+  "footer_text": "© 2026 Mehrsprachiges Portfolio. Alle Rechte vorbehalten."
+}
